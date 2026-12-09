@@ -193,7 +193,7 @@ interface SkillProgressItem {
 
 const DEFAULT_SKILL_CATEGORIES = [
   "Communication",
-  "Social Interaction",
+  "Attention",
   "Behavior",
   "Cognitive",
   "Motor Skills",
@@ -208,8 +208,8 @@ const normalizeCategoryName = (rawName?: string): string => {
     cognative: "Cognitive",
     cognitive: "Cognitive",
     communication: "Communication",
-    "social interaction": "Social Interaction",
-    social: "Social Interaction",
+    "Attention": "Attention",
+    social: "Attention",
     behavior: "Behavior",
     behaviour: "Behavior",
     "motor skills": "Motor Skills",
