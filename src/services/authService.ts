@@ -290,6 +290,16 @@ export const authService = {
     return response.data;
   },
 
+  async getGameResultsByUserId(token: string, userId: number | string) {
+    const response = await axios.get(`${BASE_URL}/games/results/${userId}`, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+      },
+    });
+
+    return response.data;
+  },
+
   // async register(
   //   token: string,
   //   payload: any

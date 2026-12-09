@@ -90,12 +90,15 @@
 .UserDeatilswrap .skills-section { grid-column: 1 / -1; padding: 18px 10px 10px; }
 .UserDeatilswrap .skills-header { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
 .UserDeatilswrap .skills-content { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr); gap: 35px; }
-.UserDeatilswrap .skills-list { display: flex; flex-direction: column; gap: 10px; }
+.UserDeatilswrap .skills-list { display: flex; flex-direction: column; gap: 14px; }
 .UserDeatilswrap .chart-area { position: relative; flex: 1; height: 178px; }
-.UserDeatilswrap .skill-row { display: grid; grid-template-columns: 34px 125px minmax(100px, 1fr) 55px 150px; align-items: center; gap: 8px; }
+.UserDeatilswrap .skill-row { display: grid; grid-template-columns: 34px 135px minmax(120px, 1fr) 72px 140px; align-items: center; gap: 10px; }
+.UserDeatilswrap .skill-progress-wrap { display: flex; flex-direction: column; gap: 4px; }
 .UserDeatilswrap .skill-progress { height: 5px; overflow: hidden; border-radius: 10px; background: var(--GreyBorders); }
-.UserDeatilswrap .skill-progress div { height: 100%; border-radius: inherit; background: var(--ColorBlue); }
-.UserDeatilswrap .skill-time { font-size: 11px; font-weight: 600; color: var(--TextcolorGrey); }
+.UserDeatilswrap .skill-progress div { height: 100%; border-radius: inherit; background: var(--ColorBlue); transition: width 0.3s ease; }
+.UserDeatilswrap .skill-meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 11px; color: var(--TextcolorGrey); }
+.UserDeatilswrap .skill-time { font-size: 13px; font-weight: 600; color: var(--TextcolorBlack); white-space: nowrap; text-align: right; }
+.UserDeatilswrap .skill-not-played { grid-column: 4 / 6; font-size: 13px; color: var(--TextcolorGrey); text-align: center; }
 .UserDeatilswrap .status{width: 65px; font-size: 15px; color: var(--TextcolorBlack);}
 .UserDeatilswrap .skill-status { display: flex; align-items: center; gap: 8px; color: var(--TextcolorGrey); font-size: 12px; }
 .UserDeatilswrap .chart { display: flex; height: 180px; gap: 20px;}
